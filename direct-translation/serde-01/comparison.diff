@@ -1,0 +1,199 @@
+--- src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt	2026-10-16 21:24:48
++++ direct-translation/serde-01/generated.kt	2026-10-24 19:09:16
+@@ -1,145 +1,63 @@
+-// port-lint: source bitness.rs
+-package io.github.kotlinmania.osinfo
++package `io`.`github`.`kotlinmania`.`osinfo`
+ 
+-import io.github.kotlinmania.libc.unix.bsd.popen
+-import io.github.kotlinmania.libc.unix.fgets
+-import io.github.kotlinmania.libc.unix.pclose
+-import kotlinx.serialization.Serializable
++import io.github.kotlinmania.serde.SerdeResult
++import io.github.kotlinmania.serde.SerdeError
++import io.github.kotlinmania.serdecore.ser.Serialize
++import io.github.kotlinmania.serdecore.ser.Serializer
++import io.github.kotlinmania.serdecore.de.*
+ 
+-// spell-checker:ignore getconf
++/// Operating system architecture in terms of how many bits compose the basic values it can deal with.
++public object `BitnessSerde` : Deserialize<`Bitness`> {
++    fun value(value: `Bitness`): Serialize = object : Serialize {
++        override fun <Ok> serialize(serializer: Serializer<Ok>): SerdeResult<Ok> = `BitnessSerde`.serialize(value, serializer)
++    }
+ 
+-/**
+- * Operating system architecture in terms of how many bits compose the basic values it can deal with.
+- */
+-@Serializable
+-enum class Bitness {
+-    /** Unknown bitness (unable to determine). */
+-    Unknown,
++    fun <Ok> serialize(value: `Bitness`, serializer: Serializer<Ok>): SerdeResult<Ok> = when (value) {
++        /// Unknown bitness (unable to determine).
++        `Bitness`.`Unknown` -> serializer.serializeUnitVariant("Bitness", 0u, "Unknown")
++        /// 32-bit.
++        `Bitness`.`X32` -> serializer.serializeUnitVariant("Bitness", 1u, "X32")
++        /// 64-bit.
++        `Bitness`.`X64` -> serializer.serializeUnitVariant("Bitness", 2u, "X64")
++    }
+ 
+-    /** 32-bit. */
+-    X32,
++    private val variants = listOf("Unknown", "X32", "X64")
+ 
+-    /** 64-bit. */
+-    X64,
+-    ;
++    override fun <D : Deserializer> deserialize(deserializer: D): SerdeResult<`Bitness`> =
++        deserializer.deserializeEnum("Bitness", variants, object : Visitor<`Bitness`> {
++            override fun expecting(): String = "enum Bitness"
++            override fun <A : EnumAccess> visitEnum(access: A): SerdeResult<`Bitness`> =
++                access.variantSeed(VariantSeed).flatMap { (value, payload) -> payload.unitVariant().map { value } }
++        })
+ 
+-    internal fun fmt(): String =
+-        when (this) {
+-            Unknown -> "unknown bitness"
+-            X32 -> "32-bit"
+-            X64 -> "64-bit"
++    private object VariantSeed : DeserializeSeed<`Bitness`> {
++        override fun <D : Deserializer> deserialize(deserializer: D): SerdeResult<`Bitness`> =
++            deserializer.deserializeIdentifier(IdentifierVisitor)
++    }
++
++    private object IdentifierVisitor : Visitor<`Bitness`> {
++        override fun expecting(): String = "variant identifier"
++        override fun visitStr(v: String): SerdeResult<`Bitness`> = when (v) {
++            "Unknown" -> SerdeResult.success(`Bitness`.`Unknown`)
++            "X32" -> SerdeResult.success(`Bitness`.`X32`)
++            "X64" -> SerdeResult.success(`Bitness`.`X64`)
++            else -> SerdeResult.failure(SerdeError.unknownVariant(v, variants))
+         }
+ 
+-    override fun toString(): String = fmt()
+-
+-    companion object {
+-        private fun runCommandOutput(command: String): String? {
+-            val stream = popen(command, "r") ?: return null
+-            val out = StringBuilder()
+-            while (true) {
+-                val line = fgets(null, 256, stream) ?: break
+-                out.append(line)
+-            }
+-            val status = pclose(stream)
+-            return if (status == 0) out.toString() else null
++        override fun visitBytes(v: ByteArray): SerdeResult<`Bitness`> = when {
++            v.contentEquals("Unknown".encodeToByteArray()) -> SerdeResult.success(`Bitness`.`Unknown`)
++            v.contentEquals("X32".encodeToByteArray()) -> SerdeResult.success(`Bitness`.`X32`)
++            v.contentEquals("X64".encodeToByteArray()) -> SerdeResult.success(`Bitness`.`X64`)
++            else -> SerdeResult.failure(SerdeError.unknownVariant(v.decodeToString(), variants))
+         }
+ 
+-        internal fun get(): Bitness =
+-            when (uname(UnameField.Sysname)) {
+-                "NetBSD" -> {
+-                    when (runCommandOutput("sysctl -n hw.machine_arch")) {
+-                        "amd64\n" -> X64
+-                        "x86_64\n" -> X64
+-                        "i386\n" -> X32
+-                        "aarch64\n" -> X64
+-                        "earmv7hf\n" -> X32
+-                        "sparc64\n" -> X64
+-                        else -> Unknown
+-                    }
+-                }
+-
+-                "OpenBSD" -> {
+-                    when (runCommandOutput("sysctl -n hw.machine")) {
+-                        "amd64\n" -> X64
+-                        "x86_64\n" -> X64
+-                        "i386\n" -> X32
+-                        "aarch64\n" -> X64
+-                        "earmv7hf\n" -> X32
+-                        "sparc64\n" -> X64
+-                        else -> Unknown
+-                    }
+-                }
+-
+-                "SunOS", "illumos" -> {
+-                    when (runCommandOutput("isainfo -b")) {
+-                        "64\n" -> X64
+-                        "32\n" -> X32
+-                        else -> Unknown
+-                    }
+-                }
+-
+-                "AIX" -> {
+-                    when (runCommandOutput("prtconf -c")) {
+-                        "CPU Type: 64-bit\n" -> X64
+-                        "CPU Type: 32-bit\n" -> X32
+-                        else -> Unknown
+-                    }
+-                }
+-
+-                else -> {
+-                    when (runCommandOutput("getconf LONG_BIT")) {
+-                        "32\n" -> {
+-                            X32
+-                        }
+-
+-                        "64\n" -> {
+-                            X64
+-                        }
+-
+-                        else -> {
+-                            when (uname(UnameField.Machine)) {
+-                                "wasm32", "i386", "earmv7hf", "x86", "arm" -> X32
+-                                "amd64", "x86_64", "aarch64", "arm64", "sparc64" -> X64
+-                                else -> Unknown
+-                            }
+-                        }
+-                    }
+-                }
+-            }
+-
+-        @OptIn(kotlin.experimental.ExperimentalObjCRefinement::class)
+-        @kotlin.native.HiddenFromObjC
+-        fun jsonSchema(
+-            generator: io.github.kotlinmania.schemars.generate.SchemaGenerator =
+-                io.github.kotlinmania.schemars.generate.SchemaGenerator
+-                    .default(),
+-        ): io.github.kotlinmania.schemars.Schema = jsonSchemaDescriptor.jsonSchema(generator)
++        override fun visitU64(v: ULong): SerdeResult<`Bitness`> = when (v) {
++            0uL -> SerdeResult.success(`Bitness`.`Unknown`)
++            1uL -> SerdeResult.success(`Bitness`.`X32`)
++            2uL -> SerdeResult.success(`Bitness`.`X64`)
++            else -> SerdeResult.failure(SerdeError.invalidValue(Unexpected.Unsigned(v), object : Expected {
++                override fun expecting(): String = "variant index 0 <= i < 3"
++            }))
++        }
+     }
+ }
+-
+-@OptIn(kotlin.experimental.ExperimentalObjCRefinement::class)
+-@kotlin.native.HiddenFromObjC
+-val Bitness.Companion.jsonSchemaDescriptor: io.github.kotlinmania.schemars.JsonSchema
+-    get() =
+-        object : io.github.kotlinmania.schemars.JsonSchema {
+-            override fun schemaName(): String = "Bitness"
+-
+-            override fun schemaId(): String = "os_info::bitness::Bitness"
+-
+-            override fun jsonSchema(
+-                generator: io.github.kotlinmania.schemars.generate.SchemaGenerator,
+-            ): io.github.kotlinmania.schemars.Schema =
+-                io.github.kotlinmania.schemars.jsonSchema {
+-                    this["description"] =
+-                        "Operating system architecture in terms of how many bits compose the basic values it can deal with."
+-                    this["type"] = "string"
+-                    this["enum"] =
+-                        io.github.kotlinmania.schemars.Value.Array(
+-                            Bitness.entries
+-                                .map {
+-                                    io.github.kotlinmania.schemars.Value
+-                                        .Str(it.name)
+-                                }.toMutableList(),
+-                        )
+-                }
+-        }

@@ -1,0 +1,5 @@
+source_utf16_start	source_utf16_end	generated_anchor
+362	464	codec
+715	757	serialize:Unknown
+775	786	serialize:X32
+800	811	serialize:X64
