@@ -1,0 +1,655 @@
+
+=== Complete Source Symbol Inventory ===
+Types, API declarations, functions, properties/constants, enum variants and aliases.
+Name/owner presence is distinct from parameter/body/overload parity reported above. Parser warnings remain review requirements.
+PRESENT function current_platform at tmp/os_info/src/aix/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/aix/Aix.kt:13
+PRESENT function get_version at tmp/os_info/src/aix/mod.rs:29 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/aix/Aix.kt:32
+PRESENT function get_os at tmp/os_info/src/aix/mod.rs:35 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/aix/Aix.kt:38
+MISSING_SYMBOL function os_type at tmp/os_info/src/aix/mod.rs:47
+EXTRA_TARGET_SYMBOL type AixTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/aix/AixTest.kt:8
+EXTRA_TARGET_SYMBOL function AixTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/aix/AixTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/android/mod.rs:7 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/android/Android.kt:14
+PRESENT function version at tmp/os_info/src/android/mod.rs:26 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/android/Android.kt:34
+MISSING_SYMBOL function os_type at tmp/os_info/src/android/mod.rs:41
+EXTRA_TARGET_SYMBOL type AndroidTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/android/AndroidTest.kt:8
+EXTRA_TARGET_SYMBOL function AndroidTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/android/AndroidTest.kt:9
+MISSING_SYMBOL function get at tmp/os_info/src/architecture.rs:3
+MISSING_SYMBOL function uname_nonempty at tmp/os_info/src/architecture.rs:12
+EXTRA_TARGET_SYMBOL type Architecture at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Architecture.kt:4
+EXTRA_TARGET_SYMBOL function Architecture::get at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Architecture.kt:5
+EXTRA_TARGET_SYMBOL type ArchitectureTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/ArchitectureTest.kt:7
+EXTRA_TARGET_SYMBOL function ArchitectureTest::unameNonempty at src/commonTest/kotlin/io/github/kotlinmania/osinfo/ArchitectureTest.kt:8
+PRESENT type Bitness at tmp/os_info/src/bitness.rs:22 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:14
+PRESENT enum_variant Bitness::Unknown at tmp/os_info/src/bitness.rs:24 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:17
+PRESENT enum_variant Bitness::X32 at tmp/os_info/src/bitness.rs:26 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:20
+PRESENT enum_variant Bitness::X64 at tmp/os_info/src/bitness.rs:28 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:23
+MISSING_SYMBOL function fmt at tmp/os_info/src/bitness.rs:32
+MISSING_SYMBOL function get at tmp/os_info/src/bitness.rs:48
+MISSING_SYMBOL function get at tmp/os_info/src/bitness.rs:57
+MISSING_SYMBOL function get at tmp/os_info/src/bitness.rs:74
+MISSING_SYMBOL function get at tmp/os_info/src/bitness.rs:87
+MISSING_SYMBOL function get at tmp/os_info/src/bitness.rs:96
+MISSING_SYMBOL function get_bitness at tmp/os_info/src/bitness.rs:122
+MISSING_SYMBOL function display at tmp/os_info/src/bitness.rs:128
+EXTRA_TARGET_SYMBOL function Bitness::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:26
+EXTRA_TARGET_SYMBOL function Bitness::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:33
+EXTRA_TARGET_SYMBOL function Bitness::Companion::runCommandOutput at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:36
+EXTRA_TARGET_SYMBOL function Bitness::Companion::get at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:47
+EXTRA_TARGET_SYMBOL type BitnessTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:8
+EXTRA_TARGET_SYMBOL function BitnessTest::getBitness at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:9
+EXTRA_TARGET_SYMBOL function BitnessTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:15
+PRESENT function current_platform at tmp/os_info/src/cygwin/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/cygwin/Cygwin.kt:14
+MISSING_SYMBOL function os_type at tmp/os_info/src/cygwin/mod.rs:36
+EXTRA_TARGET_SYMBOL type CygwinTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/cygwin/CygwinTest.kt:8
+EXTRA_TARGET_SYMBOL function CygwinTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/cygwin/CygwinTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/dragonfly/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/dragonfly/Dragonfly.kt:13
+MISSING_SYMBOL function os_type at tmp/os_info/src/dragonfly/mod.rs:35
+EXTRA_TARGET_SYMBOL type DragonflyTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/dragonfly/DragonflyTest.kt:8
+EXTRA_TARGET_SYMBOL function DragonflyTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/dragonfly/DragonflyTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/emscripten/mod.rs:6 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/emscripten/Emscripten.kt:9
+MISSING_SYMBOL function os_type at tmp/os_info/src/emscripten/mod.rs:20
+EXTRA_TARGET_SYMBOL type EmscriptenTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/emscripten/EmscriptenTest.kt:8
+EXTRA_TARGET_SYMBOL function EmscriptenTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/emscripten/EmscriptenTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/freebsd/mod.rs:12 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/freebsd/Freebsd.kt:17
+PRESENT function get_os at tmp/os_info/src/freebsd/mod.rs:30 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/freebsd/Freebsd.kt:36
+MISSING_SYMBOL function os_type at tmp/os_info/src/freebsd/mod.rs:60
+EXTRA_TARGET_SYMBOL type FreebsdTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/freebsd/FreebsdTest.kt:8
+EXTRA_TARGET_SYMBOL function FreebsdTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/freebsd/FreebsdTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/illumos/mod.rs:12 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/illumos/Illumos.kt:13
+PRESENT function get_os at tmp/os_info/src/illumos/mod.rs:30 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/illumos/Illumos.kt:32
+MISSING_SYMBOL function os_type at tmp/os_info/src/illumos/mod.rs:43
+EXTRA_TARGET_SYMBOL type IllumosTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/illumos/IllumosTest.kt:8
+EXTRA_TARGET_SYMBOL function IllumosTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/illumos/IllumosTest.kt:9
+PRESENT type Info at tmp/os_info/src/info.rs:23 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:21
+MISSING_SYMBOL function unknown at tmp/os_info/src/info.rs:55
+MISSING_SYMBOL function with_type at tmp/os_info/src/info.rs:82
+MISSING_SYMBOL function os_type at tmp/os_info/src/info.rs:99
+MISSING_SYMBOL function version at tmp/os_info/src/info.rs:113
+MISSING_SYMBOL function edition at tmp/os_info/src/info.rs:126
+MISSING_SYMBOL function codename at tmp/os_info/src/info.rs:139
+MISSING_SYMBOL function bitness at tmp/os_info/src/info.rs:153
+MISSING_SYMBOL function architecture at tmp/os_info/src/info.rs:166
+MISSING_SYMBOL function default at tmp/os_info/src/info.rs:172
+MISSING_SYMBOL function fmt at tmp/os_info/src/info.rs:178
+MISSING_SYMBOL function unknown at tmp/os_info/src/info.rs:199
+MISSING_SYMBOL function with_type at tmp/os_info/src/info.rs:210
+MISSING_SYMBOL function default at tmp/os_info/src/info.rs:263
+MISSING_SYMBOL function display at tmp/os_info/src/info.rs:268
+EXTRA_TARGET_SYMBOL property Info::osType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:24
+EXTRA_TARGET_SYMBOL property Info::version at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:26
+EXTRA_TARGET_SYMBOL property Info::edition at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:28
+EXTRA_TARGET_SYMBOL property Info::codename at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:30
+EXTRA_TARGET_SYMBOL property Info::bitness at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:35
+EXTRA_TARGET_SYMBOL property Info::architecture at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:37
+EXTRA_TARGET_SYMBOL function Info::osType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:49
+EXTRA_TARGET_SYMBOL function Info::version at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:61
+EXTRA_TARGET_SYMBOL function Info::edition at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:73
+EXTRA_TARGET_SYMBOL function Info::codename at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:85
+EXTRA_TARGET_SYMBOL function Info::bitness at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:97
+EXTRA_TARGET_SYMBOL function Info::architecture at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:109
+EXTRA_TARGET_SYMBOL function Info::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:111
+EXTRA_TARGET_SYMBOL function Info::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:127
+EXTRA_TARGET_SYMBOL function Info::compareTo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:129
+EXTRA_TARGET_SYMBOL function Info::Companion::unknown at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:147
+EXTRA_TARGET_SYMBOL function Info::Companion::withType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:160
+EXTRA_TARGET_SYMBOL function Info::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:173
+EXTRA_TARGET_SYMBOL function Info::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:175
+EXTRA_TARGET_SYMBOL type InfoTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:7
+EXTRA_TARGET_SYMBOL function InfoTest::unknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:8
+EXTRA_TARGET_SYMBOL function InfoTest::withType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:19
+EXTRA_TARGET_SYMBOL function InfoTest::default at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:73
+EXTRA_TARGET_SYMBOL function InfoTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:78
+PRESENT function current_platform at tmp/os_info/src/ios/mod.rs:9 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:16
+PRESENT function version at tmp/os_info/src/ios/mod.rs:28 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:36
+PRESENT function system_version at tmp/os_info/src/ios/mod.rs:36 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:42
+MISSING_SYMBOL function os_type at tmp/os_info/src/ios/mod.rs:48
+EXTRA_TARGET_SYMBOL type IosTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/ios/IosTest.kt:8
+EXTRA_TARGET_SYMBOL function IosTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/ios/IosTest.kt:9
+PRESENT function get at tmp/os_info/src/lib.rs:137 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsInfo.kt:24
+EXTRA_TARGET_SYMBOL function currentPlatform at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsInfo.kt:26
+PRESENT function get at tmp/os_info/src/linux/file_release.rs:9 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:20
+PRESENT function retrieve at tmp/os_info/src/linux/file_release.rs:13 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:22
+PRESENT type ReleaseInfo at tmp/os_info/src/linux/file_release.rs:60 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:80
+MISSING_SYMBOL function fmt at tmp/os_info/src/linux/file_release.rs:72
+PRESENT property DISTRIBUTIONS at tmp/os_info/src/linux/file_release.rs:83 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:95
+MISSING_SYMBOL function almalinux_9_0_release at tmp/os_info/src/linux/file_release.rs:222
+MISSING_SYMBOL function alpaquita_os_release at tmp/os_info/src/linux/file_release.rs:233
+MISSING_SYMBOL function alpine_3_12_os_release at tmp/os_info/src/linux/file_release.rs:244
+MISSING_SYMBOL function alpine_release at tmp/os_info/src/linux/file_release.rs:255
+MISSING_SYMBOL function alt_p11_os_release at tmp/os_info/src/linux/file_release.rs:266
+MISSING_SYMBOL function amazon_1_os_release at tmp/os_info/src/linux/file_release.rs:277
+MISSING_SYMBOL function amazon_2_os_release at tmp/os_info/src/linux/file_release.rs:288
+MISSING_SYMBOL function aosc_os_release at tmp/os_info/src/linux/file_release.rs:299
+MISSING_SYMBOL function arch_os_release at tmp/os_info/src/linux/file_release.rs:310
+MISSING_SYMBOL function archarm_os_release at tmp/os_info/src/linux/file_release.rs:321
+MISSING_SYMBOL function artix_os_release at tmp/os_info/src/linux/file_release.rs:332
+MISSING_SYMBOL function bluefin_os_release at tmp/os_info/src/linux/file_release.rs:343
+MISSING_SYMBOL function instant_os_release at tmp/os_info/src/linux/file_release.rs:354
+MISSING_SYMBOL function centos_7_os_release at tmp/os_info/src/linux/file_release.rs:365
+MISSING_SYMBOL function centos_stream_os_release at tmp/os_info/src/linux/file_release.rs:376
+MISSING_SYMBOL function centos_release at tmp/os_info/src/linux/file_release.rs:387
+MISSING_SYMBOL function centos_release_unknown at tmp/os_info/src/linux/file_release.rs:398
+MISSING_SYMBOL function debian_11_os_release at tmp/os_info/src/linux/file_release.rs:409
+MISSING_SYMBOL function fedora_32_os_release at tmp/os_info/src/linux/file_release.rs:420
+MISSING_SYMBOL function fedora_35_os_release at tmp/os_info/src/linux/file_release.rs:431
+MISSING_SYMBOL function fedora_release at tmp/os_info/src/linux/file_release.rs:442
+MISSING_SYMBOL function fedora_release_unknown at tmp/os_info/src/linux/file_release.rs:453
+MISSING_SYMBOL function kali_2023_2_os_release at tmp/os_info/src/linux/file_release.rs:464
+MISSING_SYMBOL function manjaro_arm_release at tmp/os_info/src/linux/file_release.rs:475
+MISSING_SYMBOL function mariner_release at tmp/os_info/src/linux/file_release.rs:486
+MISSING_SYMBOL function mariner_release_unknown at tmp/os_info/src/linux/file_release.rs:497
+MISSING_SYMBOL function mint_os_release at tmp/os_info/src/linux/file_release.rs:508
+MISSING_SYMBOL function nixos_os_release at tmp/os_info/src/linux/file_release.rs:519
+MISSING_SYMBOL function nobara_os_release at tmp/os_info/src/linux/file_release.rs:533
+MISSING_SYMBOL function uos_os_release at tmp/os_info/src/linux/file_release.rs:544
+MISSING_SYMBOL function none_invalid_os_release at tmp/os_info/src/linux/file_release.rs:555
+MISSING_SYMBOL function none_no_release at tmp/os_info/src/linux/file_release.rs:563
+MISSING_SYMBOL function none_no_path at tmp/os_info/src/linux/file_release.rs:571
+MISSING_SYMBOL function opencloudos_os_release at tmp/os_info/src/linux/file_release.rs:579
+MISSING_SYMBOL function openeuler_os_release at tmp/os_info/src/linux/file_release.rs:590
+MISSING_SYMBOL function opensuse_tumbleweed_os_release at tmp/os_info/src/linux/file_release.rs:601
+MISSING_SYMBOL function oracle_linux_os_release at tmp/os_info/src/linux/file_release.rs:612
+MISSING_SYMBOL function rhel_8_os_release at tmp/os_info/src/linux/file_release.rs:623
+MISSING_SYMBOL function rhel_7_os_release at tmp/os_info/src/linux/file_release.rs:634
+MISSING_SYMBOL function redhat_release at tmp/os_info/src/linux/file_release.rs:645
+MISSING_SYMBOL function redhat_release_unknown at tmp/os_info/src/linux/file_release.rs:656
+MISSING_SYMBOL function rocky_9_2_release at tmp/os_info/src/linux/file_release.rs:667
+MISSING_SYMBOL function suse_12_os_release at tmp/os_info/src/linux/file_release.rs:678
+MISSING_SYMBOL function suse_15_os_release at tmp/os_info/src/linux/file_release.rs:689
+MISSING_SYMBOL function ubuntu_os_release at tmp/os_info/src/linux/file_release.rs:700
+MISSING_SYMBOL function ultramarine_os_release at tmp/os_info/src/linux/file_release.rs:711
+MISSING_SYMBOL function void_os_release at tmp/os_info/src/linux/file_release.rs:722
+MISSING_SYMBOL function cachy_os_release at tmp/os_info/src/linux/file_release.rs:733
+MISSING_SYMBOL function pika_os_release at tmp/os_info/src/linux/file_release.rs:744
+MISSING_SYMBOL function release_info_debug at tmp/os_info/src/linux/file_release.rs:755
+EXTRA_TARGET_SYMBOL property ReleaseInfo::path at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:82
+EXTRA_TARGET_SYMBOL property ReleaseInfo::osType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:84
+EXTRA_TARGET_SYMBOL property ReleaseInfo::version at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:86
+EXTRA_TARGET_SYMBOL function ReleaseInfo::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/FileRelease.kt:88
+EXTRA_TARGET_SYMBOL type FileReleaseTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:11
+EXTRA_TARGET_SYMBOL function FileReleaseTest::osRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:12
+EXTRA_TARGET_SYMBOL function FileReleaseTest::alpineReleaseFile at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:15
+EXTRA_TARGET_SYMBOL function FileReleaseTest::centosRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:18
+EXTRA_TARGET_SYMBOL function FileReleaseTest::fedoraRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:21
+EXTRA_TARGET_SYMBOL function FileReleaseTest::redhatRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:24
+EXTRA_TARGET_SYMBOL function FileReleaseTest::almalinux90Release at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:27
+EXTRA_TARGET_SYMBOL function FileReleaseTest::alpaquitaOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:36
+EXTRA_TARGET_SYMBOL function FileReleaseTest::alpine312OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:52
+EXTRA_TARGET_SYMBOL function FileReleaseTest::alpineRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:61
+EXTRA_TARGET_SYMBOL function FileReleaseTest::altP11OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:70
+EXTRA_TARGET_SYMBOL function FileReleaseTest::amazon1OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:79
+EXTRA_TARGET_SYMBOL function FileReleaseTest::amazon2OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:88
+EXTRA_TARGET_SYMBOL function FileReleaseTest::aoscOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:97
+EXTRA_TARGET_SYMBOL function FileReleaseTest::archOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:106
+EXTRA_TARGET_SYMBOL function FileReleaseTest::archarmOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:115
+EXTRA_TARGET_SYMBOL function FileReleaseTest::artixOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:124
+EXTRA_TARGET_SYMBOL function FileReleaseTest::bluefinOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:133
+EXTRA_TARGET_SYMBOL function FileReleaseTest::instantOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:142
+EXTRA_TARGET_SYMBOL function FileReleaseTest::centos7OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:151
+EXTRA_TARGET_SYMBOL function FileReleaseTest::centosStreamOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:160
+EXTRA_TARGET_SYMBOL function FileReleaseTest::centosRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:169
+EXTRA_TARGET_SYMBOL function FileReleaseTest::centosReleaseUnknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:178
+EXTRA_TARGET_SYMBOL function FileReleaseTest::debian11OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:187
+EXTRA_TARGET_SYMBOL function FileReleaseTest::fedora32OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:196
+EXTRA_TARGET_SYMBOL function FileReleaseTest::fedora35OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:205
+EXTRA_TARGET_SYMBOL function FileReleaseTest::fedoraRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:214
+EXTRA_TARGET_SYMBOL function FileReleaseTest::fedoraReleaseUnknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:223
+EXTRA_TARGET_SYMBOL function FileReleaseTest::kali20232OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:232
+EXTRA_TARGET_SYMBOL function FileReleaseTest::manjaroArmRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:241
+EXTRA_TARGET_SYMBOL function FileReleaseTest::marinerRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:250
+EXTRA_TARGET_SYMBOL function FileReleaseTest::marinerReleaseUnknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:259
+EXTRA_TARGET_SYMBOL function FileReleaseTest::mintOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:268
+EXTRA_TARGET_SYMBOL function FileReleaseTest::nixosOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:277
+EXTRA_TARGET_SYMBOL function FileReleaseTest::nobaraOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:286
+EXTRA_TARGET_SYMBOL function FileReleaseTest::uosOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:295
+EXTRA_TARGET_SYMBOL function FileReleaseTest::noneInvalidOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:304
+EXTRA_TARGET_SYMBOL function FileReleaseTest::noneNoRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:311
+EXTRA_TARGET_SYMBOL function FileReleaseTest::noneNoPath at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:317
+EXTRA_TARGET_SYMBOL function FileReleaseTest::opencloudosOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:323
+EXTRA_TARGET_SYMBOL function FileReleaseTest::openeulerOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:332
+EXTRA_TARGET_SYMBOL function FileReleaseTest::opensuseTumbleweedOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:341
+EXTRA_TARGET_SYMBOL function FileReleaseTest::oracleLinuxOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:350
+EXTRA_TARGET_SYMBOL function FileReleaseTest::rhel8OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:359
+EXTRA_TARGET_SYMBOL function FileReleaseTest::rhel7OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:368
+EXTRA_TARGET_SYMBOL function FileReleaseTest::redhatRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:377
+EXTRA_TARGET_SYMBOL function FileReleaseTest::redhatReleaseUnknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:386
+EXTRA_TARGET_SYMBOL function FileReleaseTest::rocky92Release at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:395
+EXTRA_TARGET_SYMBOL function FileReleaseTest::suse12OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:404
+EXTRA_TARGET_SYMBOL function FileReleaseTest::suse15OsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:413
+EXTRA_TARGET_SYMBOL function FileReleaseTest::ubuntuOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:422
+EXTRA_TARGET_SYMBOL function FileReleaseTest::ultramarineOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:431
+EXTRA_TARGET_SYMBOL function FileReleaseTest::voidOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:440
+EXTRA_TARGET_SYMBOL function FileReleaseTest::cachyOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:449
+EXTRA_TARGET_SYMBOL function FileReleaseTest::pikaOsRelease at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:458
+EXTRA_TARGET_SYMBOL function FileReleaseTest::releaseInfoDebug at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:467
+MISSING_SYMBOL function get at tmp/os_info/src/linux/lsb_release.rs:9
+PRESENT type LsbRelease at tmp/os_info/src/linux/lsb_release.rs:75 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:19
+PRESENT function retrieve at tmp/os_info/src/linux/lsb_release.rs:81 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:94
+PRESENT function parse at tmp/os_info/src/linux/lsb_release.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:120
+MISSING_SYMBOL function debian at tmp/os_info/src/linux/lsb_release.rs:129
+MISSING_SYMBOL function alpaquita at tmp/os_info/src/linux/lsb_release.rs:137
+MISSING_SYMBOL function altlinux at tmp/os_info/src/linux/lsb_release.rs:145
+MISSING_SYMBOL function aosc at tmp/os_info/src/linux/lsb_release.rs:153
+MISSING_SYMBOL function arch at tmp/os_info/src/linux/lsb_release.rs:161
+MISSING_SYMBOL function artix at tmp/os_info/src/linux/lsb_release.rs:169
+MISSING_SYMBOL function fedora at tmp/os_info/src/linux/lsb_release.rs:177
+MISSING_SYMBOL function kali_2023_2 at tmp/os_info/src/linux/lsb_release.rs:185
+MISSING_SYMBOL function ubuntu at tmp/os_info/src/linux/lsb_release.rs:193
+MISSING_SYMBOL function mint at tmp/os_info/src/linux/lsb_release.rs:201
+MISSING_SYMBOL function nixos at tmp/os_info/src/linux/lsb_release.rs:209
+MISSING_SYMBOL function nobara at tmp/os_info/src/linux/lsb_release.rs:220
+MISSING_SYMBOL function uos at tmp/os_info/src/linux/lsb_release.rs:228
+MISSING_SYMBOL function amazon1 at tmp/os_info/src/linux/lsb_release.rs:236
+MISSING_SYMBOL function amazon2 at tmp/os_info/src/linux/lsb_release.rs:244
+MISSING_SYMBOL function redhat_enterprise_8 at tmp/os_info/src/linux/lsb_release.rs:252
+MISSING_SYMBOL function redhat_enterprise_7 at tmp/os_info/src/linux/lsb_release.rs:263
+MISSING_SYMBOL function redhat_enterprise_6 at tmp/os_info/src/linux/lsb_release.rs:274
+MISSING_SYMBOL function suse_enterprise_15_1 at tmp/os_info/src/linux/lsb_release.rs:285
+MISSING_SYMBOL function suse_enterprise_12_5 at tmp/os_info/src/linux/lsb_release.rs:293
+MISSING_SYMBOL function open_suse_15_1 at tmp/os_info/src/linux/lsb_release.rs:301
+MISSING_SYMBOL function oracle_linux_7_5 at tmp/os_info/src/linux/lsb_release.rs:309
+MISSING_SYMBOL function oracle_linux_8_1 at tmp/os_info/src/linux/lsb_release.rs:317
+MISSING_SYMBOL function pop_os_20_04_lts at tmp/os_info/src/linux/lsb_release.rs:325
+MISSING_SYMBOL function solus_4_1 at tmp/os_info/src/linux/lsb_release.rs:333
+MISSING_SYMBOL function manjaro at tmp/os_info/src/linux/lsb_release.rs:341
+MISSING_SYMBOL function manjaro_arm at tmp/os_info/src/linux/lsb_release.rs:349
+MISSING_SYMBOL function mariner at tmp/os_info/src/linux/lsb_release.rs:357
+MISSING_SYMBOL function endeavouros at tmp/os_info/src/linux/lsb_release.rs:365
+MISSING_SYMBOL function ultramarine at tmp/os_info/src/linux/lsb_release.rs:373
+MISSING_SYMBOL function void_linux at tmp/os_info/src/linux/lsb_release.rs:384
+MISSING_SYMBOL function raspbian at tmp/os_info/src/linux/lsb_release.rs:391
+MISSING_SYMBOL function cachyos at tmp/os_info/src/linux/lsb_release.rs:399
+MISSING_SYMBOL function pikaos at tmp/os_info/src/linux/lsb_release.rs:406
+PRESENT function file at tmp/os_info/src/linux/lsb_release.rs:412 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:279
+PRESENT function alpaquita_file at tmp/os_info/src/linux/lsb_release.rs:420 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:285
+PRESENT function alt_file at tmp/os_info/src/linux/lsb_release.rs:427 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:291
+PRESENT function aosc_file at tmp/os_info/src/linux/lsb_release.rs:434 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:297
+PRESENT function arch_file at tmp/os_info/src/linux/lsb_release.rs:441 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:303
+PRESENT function artix_file at tmp/os_info/src/linux/lsb_release.rs:449 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:310
+PRESENT function fedora_file at tmp/os_info/src/linux/lsb_release.rs:457 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:317
+PRESENT function kali_2023_2_file at tmp/os_info/src/linux/lsb_release.rs:466 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:324
+PRESENT function ubuntu_file at tmp/os_info/src/linux/lsb_release.rs:474 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:330
+PRESENT function mint_file at tmp/os_info/src/linux/lsb_release.rs:481 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:336
+PRESENT function nixos_file at tmp/os_info/src/linux/lsb_release.rs:488 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:342
+PRESENT function nobara_file at tmp/os_info/src/linux/lsb_release.rs:495 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:348
+PRESENT function uos_file at tmp/os_info/src/linux/lsb_release.rs:504 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:355
+PRESENT function amazon1_file at tmp/os_info/src/linux/lsb_release.rs:513 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:361
+PRESENT function amazon2_file at tmp/os_info/src/linux/lsb_release.rs:523 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:368
+PRESENT function rhel8_file at tmp/os_info/src/linux/lsb_release.rs:532 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:375
+PRESENT function rhel7_file at tmp/os_info/src/linux/lsb_release.rs:541 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:382
+PRESENT function rhel6_file at tmp/os_info/src/linux/lsb_release.rs:550 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:389
+PRESENT function suse_enterprise15_1_file at tmp/os_info/src/linux/lsb_release.rs:559 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:396
+PRESENT function suse_enterprise12_5_file at tmp/os_info/src/linux/lsb_release.rs:568 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:403
+PRESENT function raspberry_os_file at tmp/os_info/src/linux/lsb_release.rs:577 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:410
+PRESENT function open_suse_15_1_file at tmp/os_info/src/linux/lsb_release.rs:586 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:417
+PRESENT function oracle_server_linux_7_5_file at tmp/os_info/src/linux/lsb_release.rs:595 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:424
+PRESENT function oracle_server_linux_8_1_file at tmp/os_info/src/linux/lsb_release.rs:604 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:431
+PRESENT function pop_os_20_04_lts_file at tmp/os_info/src/linux/lsb_release.rs:613 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:438
+PRESENT function solus_4_1_file at tmp/os_info/src/linux/lsb_release.rs:622 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:445
+PRESENT function manjaro_19_0_2_file at tmp/os_info/src/linux/lsb_release.rs:631 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:452
+PRESENT function manjaro_arm_24_04 at tmp/os_info/src/linux/lsb_release.rs:640 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:459
+PRESENT function mariner_file at tmp/os_info/src/linux/lsb_release.rs:649 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:466
+PRESENT function endeavouros_file at tmp/os_info/src/linux/lsb_release.rs:658 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:473
+PRESENT function ultramarine_file at tmp/os_info/src/linux/lsb_release.rs:667 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:480
+PRESENT function void_file at tmp/os_info/src/linux/lsb_release.rs:676 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:487
+PRESENT function cachyos_file at tmp/os_info/src/linux/lsb_release.rs:685 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:494
+PRESENT function pikaos_file at tmp/os_info/src/linux/lsb_release.rs:693 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:500
+EXTRA_TARGET_SYMBOL property LsbRelease::distribution at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:20
+EXTRA_TARGET_SYMBOL property LsbRelease::version at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:21
+EXTRA_TARGET_SYMBOL property LsbRelease::codename at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:22
+EXTRA_TARGET_SYMBOL function LsbRelease::Companion::get at src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:25
+EXTRA_TARGET_SYMBOL type LsbReleaseTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:8
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::debian at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:9
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::alpaquita at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:17
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::altlinux at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:25
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::aosc at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:33
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::arch at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:41
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::artix at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:49
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::fedora at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:57
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::kali20232 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:65
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::ubuntu at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:73
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::mint at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:81
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::nixos at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:89
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::nobara at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:97
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::uos at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:105
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::amazon1 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:113
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::amazon2 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:121
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::redhatEnterprise8 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:129
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::redhatEnterprise7 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:137
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::redhatEnterprise6 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:145
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::suseEnterprise151 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:153
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::suseEnterprise125 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:161
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::openSuse151 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:169
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::oracleLinux75 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:177
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::oracleLinux81 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:185
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::popOs2004Lts at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:193
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::solus41 at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:201
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::manjaro at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:209
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::manjaroArm at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:217
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::mariner at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:225
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::endeavouros at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:233
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::ultramarine at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:241
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::voidLinux at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:249
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::raspbian at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:256
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::cachyos at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:264
+EXTRA_TARGET_SYMBOL function LsbReleaseTest::pikaos at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LsbReleaseTest.kt:271
+PARSER_REVIEW src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LinuxTest.kt: parser errors; symbol inventory may be incomplete
+PRESENT function current_platform at tmp/os_info/src/linux/mod.rs:8 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/Linux.kt:11
+MISSING_SYMBOL function os_type at tmp/os_info/src/linux/mod.rs:26
+EXTRA_TARGET_SYMBOL type LinuxTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LinuxTest.kt:8
+EXTRA_TARGET_SYMBOL function LinuxTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/LinuxTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/macos/mod.rs:7 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/macos/Macos.kt:21
+PRESENT function version at tmp/os_info/src/macos/mod.rs:31 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/macos/Macos.kt:47
+PRESENT function product_version_from_file at tmp/os_info/src/macos/mod.rs:39 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/macos/Macos.kt:53
+PRESENT function product_version at tmp/os_info/src/macos/mod.rs:91 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/macos/Macos.kt:84
+PRESENT function parse at tmp/os_info/src/macos/mod.rs:110 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/macos/Macos.kt:110
+MISSING_SYMBOL function os_type at tmp/os_info/src/macos/mod.rs:123
+MISSING_SYMBOL function os_version at tmp/os_info/src/macos/mod.rs:129
+MISSING_SYMBOL function string_product_version at tmp/os_info/src/macos/mod.rs:135
+MISSING_SYMBOL function parse_version at tmp/os_info/src/macos/mod.rs:141
+PRESENT function sw_vers_output at tmp/os_info/src/macos/mod.rs:146 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:49
+MISSING_SYMBOL function parse_beta_version at tmp/os_info/src/macos/mod.rs:153
+PRESENT function sw_vers_output_beta at tmp/os_info/src/macos/mod.rs:158 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:54
+MISSING_SYMBOL function parse_double_digit_patch_version at tmp/os_info/src/macos/mod.rs:165
+PRESENT function sw_vers_output_double_digit_patch_version at tmp/os_info/src/macos/mod.rs:170 -> src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:59
+EXTRA_TARGET_SYMBOL type MacosTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:11
+EXTRA_TARGET_SYMBOL function MacosTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:12
+EXTRA_TARGET_SYMBOL function MacosTest::osVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:18
+EXTRA_TARGET_SYMBOL function MacosTest::stringProductVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:24
+EXTRA_TARGET_SYMBOL function MacosTest::parseVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:30
+EXTRA_TARGET_SYMBOL function MacosTest::parseBetaVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:36
+EXTRA_TARGET_SYMBOL function MacosTest::parseDoubleDigitPatchVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/macos/MacosTest.kt:42
+PRESENT type Matcher at tmp/os_info/src/matcher.rs:4 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:7
+MISSING_SYMBOL enum_variant Matcher::AllTrimmed at tmp/os_info/src/matcher.rs:6
+MISSING_SYMBOL enum_variant Matcher::PrefixedWord at tmp/os_info/src/matcher.rs:9
+MISSING_SYMBOL enum_variant Matcher::PrefixedVersion at tmp/os_info/src/matcher.rs:12
+MISSING_SYMBOL enum_variant Matcher::KeyValue at tmp/os_info/src/matcher.rs:16
+MISSING_SYMBOL function find at tmp/os_info/src/matcher.rs:21
+PRESENT function find_by_key at tmp/os_info/src/matcher.rs:33 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:39
+PRESENT function find_prefixed_word at tmp/os_info/src/matcher.rs:44 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:49
+PRESENT function is_valid_version at tmp/os_info/src/matcher.rs:61 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:65
+MISSING_SYMBOL function trimmed at tmp/os_info/src/matcher.rs:71
+MISSING_SYMBOL function prefixed_word at tmp/os_info/src/matcher.rs:89
+MISSING_SYMBOL function prefixed_version at tmp/os_info/src/matcher.rs:109
+MISSING_SYMBOL function key_value at tmp/os_info/src/matcher.rs:131
+EXTRA_TARGET_SYMBOL type Matcher::AllTrimmed at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:9
+EXTRA_TARGET_SYMBOL type Matcher::PrefixedWord at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:12
+EXTRA_TARGET_SYMBOL property Matcher::PrefixedWord::prefix at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:13
+EXTRA_TARGET_SYMBOL type Matcher::PrefixedVersion at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:17
+EXTRA_TARGET_SYMBOL property Matcher::PrefixedVersion::prefix at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:18
+EXTRA_TARGET_SYMBOL type Matcher::KeyValue at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:25
+EXTRA_TARGET_SYMBOL property Matcher::KeyValue::key at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:26
+EXTRA_TARGET_SYMBOL function Matcher::find at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Matcher.kt:30
+EXTRA_TARGET_SYMBOL type MatcherTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/MatcherTest.kt:7
+EXTRA_TARGET_SYMBOL function MatcherTest::trimmed at src/commonTest/kotlin/io/github/kotlinmania/osinfo/MatcherTest.kt:8
+EXTRA_TARGET_SYMBOL function MatcherTest::prefixedWord at src/commonTest/kotlin/io/github/kotlinmania/osinfo/MatcherTest.kt:27
+EXTRA_TARGET_SYMBOL function MatcherTest::prefixedVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/MatcherTest.kt:48
+EXTRA_TARGET_SYMBOL function MatcherTest::keyValue at src/commonTest/kotlin/io/github/kotlinmania/osinfo/MatcherTest.kt:71
+PRESENT function current_platform at tmp/os_info/src/netbsd/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/netbsd/Netbsd.kt:14
+MISSING_SYMBOL function os_type at tmp/os_info/src/netbsd/mod.rs:36
+EXTRA_TARGET_SYMBOL type NetbsdTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/netbsd/NetbsdTest.kt:8
+EXTRA_TARGET_SYMBOL function NetbsdTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/netbsd/NetbsdTest.kt:9
+PRESENT function current_platform at tmp/os_info/src/openbsd/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/openbsd/Openbsd.kt:14
+MISSING_SYMBOL function os_type at tmp/os_info/src/openbsd/mod.rs:36
+EXTRA_TARGET_SYMBOL type OpenbsdTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/openbsd/OpenbsdTest.kt:8
+EXTRA_TARGET_SYMBOL function OpenbsdTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/openbsd/OpenbsdTest.kt:9
+MISSING_SYMBOL type Type at tmp/os_info/src/os_type.rs:9
+MISSING_SYMBOL enum_variant Type::AIX at tmp/os_info/src/os_type.rs:11
+MISSING_SYMBOL enum_variant Type::AlmaLinux at tmp/os_info/src/os_type.rs:13
+MISSING_SYMBOL enum_variant Type::Alpaquita at tmp/os_info/src/os_type.rs:15
+MISSING_SYMBOL enum_variant Type::Alpine at tmp/os_info/src/os_type.rs:17
+MISSING_SYMBOL enum_variant Type::ALTLinux at tmp/os_info/src/os_type.rs:19
+MISSING_SYMBOL enum_variant Type::Amazon at tmp/os_info/src/os_type.rs:21
+MISSING_SYMBOL enum_variant Type::Android at tmp/os_info/src/os_type.rs:23
+MISSING_SYMBOL enum_variant Type::AOSC at tmp/os_info/src/os_type.rs:25
+MISSING_SYMBOL enum_variant Type::Arch at tmp/os_info/src/os_type.rs:27
+MISSING_SYMBOL enum_variant Type::Artix at tmp/os_info/src/os_type.rs:29
+MISSING_SYMBOL enum_variant Type::Bluefin at tmp/os_info/src/os_type.rs:31
+MISSING_SYMBOL enum_variant Type::CachyOS at tmp/os_info/src/os_type.rs:33
+MISSING_SYMBOL enum_variant Type::CentOS at tmp/os_info/src/os_type.rs:35
+MISSING_SYMBOL enum_variant Type::Cygwin at tmp/os_info/src/os_type.rs:37
+MISSING_SYMBOL enum_variant Type::Debian at tmp/os_info/src/os_type.rs:39
+MISSING_SYMBOL enum_variant Type::DragonFly at tmp/os_info/src/os_type.rs:41
+MISSING_SYMBOL enum_variant Type::Elementary at tmp/os_info/src/os_type.rs:43
+MISSING_SYMBOL enum_variant Type::Emscripten at tmp/os_info/src/os_type.rs:45
+MISSING_SYMBOL enum_variant Type::EndeavourOS at tmp/os_info/src/os_type.rs:47
+MISSING_SYMBOL enum_variant Type::Fedora at tmp/os_info/src/os_type.rs:49
+MISSING_SYMBOL enum_variant Type::FreeBSD at tmp/os_info/src/os_type.rs:51
+MISSING_SYMBOL enum_variant Type::Garuda at tmp/os_info/src/os_type.rs:53
+MISSING_SYMBOL enum_variant Type::Gentoo at tmp/os_info/src/os_type.rs:55
+MISSING_SYMBOL enum_variant Type::HardenedBSD at tmp/os_info/src/os_type.rs:57
+MISSING_SYMBOL enum_variant Type::Illumos at tmp/os_info/src/os_type.rs:59
+MISSING_SYMBOL enum_variant Type::InstantOS at tmp/os_info/src/os_type.rs:61
+MISSING_SYMBOL enum_variant Type::Ios at tmp/os_info/src/os_type.rs:63
+MISSING_SYMBOL enum_variant Type::Kali at tmp/os_info/src/os_type.rs:65
+MISSING_SYMBOL enum_variant Type::Linux at tmp/os_info/src/os_type.rs:67
+MISSING_SYMBOL enum_variant Type::Mabox at tmp/os_info/src/os_type.rs:69
+MISSING_SYMBOL enum_variant Type::Macos at tmp/os_info/src/os_type.rs:71
+MISSING_SYMBOL enum_variant Type::Manjaro at tmp/os_info/src/os_type.rs:73
+MISSING_SYMBOL enum_variant Type::Mariner at tmp/os_info/src/os_type.rs:75
+MISSING_SYMBOL enum_variant Type::MidnightBSD at tmp/os_info/src/os_type.rs:77
+MISSING_SYMBOL enum_variant Type::Mint at tmp/os_info/src/os_type.rs:79
+MISSING_SYMBOL enum_variant Type::NetBSD at tmp/os_info/src/os_type.rs:81
+MISSING_SYMBOL enum_variant Type::NixOS at tmp/os_info/src/os_type.rs:83
+MISSING_SYMBOL enum_variant Type::Nobara at tmp/os_info/src/os_type.rs:85
+MISSING_SYMBOL enum_variant Type::OpenBSD at tmp/os_info/src/os_type.rs:87
+MISSING_SYMBOL enum_variant Type::OpenCloudOS at tmp/os_info/src/os_type.rs:89
+MISSING_SYMBOL enum_variant Type::openEuler at tmp/os_info/src/os_type.rs:91
+MISSING_SYMBOL enum_variant Type::openSUSE at tmp/os_info/src/os_type.rs:93
+MISSING_SYMBOL enum_variant Type::OracleLinux at tmp/os_info/src/os_type.rs:95
+MISSING_SYMBOL enum_variant Type::PikaOS at tmp/os_info/src/os_type.rs:97
+MISSING_SYMBOL enum_variant Type::Pop at tmp/os_info/src/os_type.rs:99
+MISSING_SYMBOL enum_variant Type::Raspbian at tmp/os_info/src/os_type.rs:102
+MISSING_SYMBOL enum_variant Type::Redhat at tmp/os_info/src/os_type.rs:104
+MISSING_SYMBOL enum_variant Type::RedHatEnterprise at tmp/os_info/src/os_type.rs:106
+MISSING_SYMBOL enum_variant Type::Redox at tmp/os_info/src/os_type.rs:108
+MISSING_SYMBOL enum_variant Type::RockyLinux at tmp/os_info/src/os_type.rs:110
+MISSING_SYMBOL enum_variant Type::Solus at tmp/os_info/src/os_type.rs:112
+MISSING_SYMBOL enum_variant Type::SUSE at tmp/os_info/src/os_type.rs:114
+MISSING_SYMBOL enum_variant Type::Ubuntu at tmp/os_info/src/os_type.rs:116
+MISSING_SYMBOL enum_variant Type::Ultramarine at tmp/os_info/src/os_type.rs:118
+MISSING_SYMBOL enum_variant Type::Uos at tmp/os_info/src/os_type.rs:120
+MISSING_SYMBOL enum_variant Type::Void at tmp/os_info/src/os_type.rs:122
+MISSING_SYMBOL enum_variant Type::Zorin at tmp/os_info/src/os_type.rs:124
+MISSING_SYMBOL enum_variant Type::Unknown at tmp/os_info/src/os_type.rs:126
+MISSING_SYMBOL enum_variant Type::Windows at tmp/os_info/src/os_type.rs:128
+MISSING_SYMBOL function default at tmp/os_info/src/os_type.rs:132
+MISSING_SYMBOL function fmt at tmp/os_info/src/os_type.rs:138
+MISSING_SYMBOL function default at tmp/os_info/src/os_type.rs:185
+MISSING_SYMBOL function display at tmp/os_info/src/os_type.rs:190
+EXTRA_TARGET_SYMBOL type OsType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:9
+EXTRA_TARGET_SYMBOL enum_variant OsType::AIX at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:12
+EXTRA_TARGET_SYMBOL enum_variant OsType::AlmaLinux at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:15
+EXTRA_TARGET_SYMBOL enum_variant OsType::Alpaquita at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:18
+EXTRA_TARGET_SYMBOL enum_variant OsType::Alpine at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:21
+EXTRA_TARGET_SYMBOL enum_variant OsType::ALTLinux at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:24
+EXTRA_TARGET_SYMBOL enum_variant OsType::Amazon at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:27
+EXTRA_TARGET_SYMBOL enum_variant OsType::Android at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:30
+EXTRA_TARGET_SYMBOL enum_variant OsType::AOSC at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:33
+EXTRA_TARGET_SYMBOL enum_variant OsType::Arch at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:36
+EXTRA_TARGET_SYMBOL enum_variant OsType::Artix at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:39
+EXTRA_TARGET_SYMBOL enum_variant OsType::Bluefin at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:42
+EXTRA_TARGET_SYMBOL enum_variant OsType::CachyOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:45
+EXTRA_TARGET_SYMBOL enum_variant OsType::CentOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:48
+EXTRA_TARGET_SYMBOL enum_variant OsType::Cygwin at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:51
+EXTRA_TARGET_SYMBOL enum_variant OsType::Debian at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:54
+EXTRA_TARGET_SYMBOL enum_variant OsType::DragonFly at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:57
+EXTRA_TARGET_SYMBOL enum_variant OsType::Elementary at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:60
+EXTRA_TARGET_SYMBOL enum_variant OsType::Emscripten at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:63
+EXTRA_TARGET_SYMBOL enum_variant OsType::EndeavourOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:66
+EXTRA_TARGET_SYMBOL enum_variant OsType::Fedora at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:69
+EXTRA_TARGET_SYMBOL enum_variant OsType::FreeBSD at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:72
+EXTRA_TARGET_SYMBOL enum_variant OsType::Garuda at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:75
+EXTRA_TARGET_SYMBOL enum_variant OsType::Gentoo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:78
+EXTRA_TARGET_SYMBOL enum_variant OsType::HardenedBSD at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:81
+EXTRA_TARGET_SYMBOL enum_variant OsType::Illumos at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:84
+EXTRA_TARGET_SYMBOL enum_variant OsType::InstantOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:87
+EXTRA_TARGET_SYMBOL enum_variant OsType::Ios at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:90
+EXTRA_TARGET_SYMBOL enum_variant OsType::Kali at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:93
+EXTRA_TARGET_SYMBOL enum_variant OsType::Linux at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:96
+EXTRA_TARGET_SYMBOL enum_variant OsType::Mabox at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:99
+EXTRA_TARGET_SYMBOL enum_variant OsType::Macos at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:102
+EXTRA_TARGET_SYMBOL enum_variant OsType::Manjaro at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:105
+EXTRA_TARGET_SYMBOL enum_variant OsType::Mariner at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:108
+EXTRA_TARGET_SYMBOL enum_variant OsType::MidnightBSD at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:111
+EXTRA_TARGET_SYMBOL enum_variant OsType::Mint at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:114
+EXTRA_TARGET_SYMBOL enum_variant OsType::NetBSD at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:117
+EXTRA_TARGET_SYMBOL enum_variant OsType::NixOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:120
+EXTRA_TARGET_SYMBOL enum_variant OsType::Nobara at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:123
+EXTRA_TARGET_SYMBOL enum_variant OsType::OpenBSD at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:126
+EXTRA_TARGET_SYMBOL enum_variant OsType::OpenCloudOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:129
+EXTRA_TARGET_SYMBOL enum_variant OsType::OpenEuler at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:132
+EXTRA_TARGET_SYMBOL enum_variant OsType::OpenSUSE at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:135
+EXTRA_TARGET_SYMBOL enum_variant OsType::OracleLinux at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:138
+EXTRA_TARGET_SYMBOL enum_variant OsType::PikaOS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:141
+EXTRA_TARGET_SYMBOL enum_variant OsType::Pop at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:144
+EXTRA_TARGET_SYMBOL enum_variant OsType::Raspbian at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:147
+EXTRA_TARGET_SYMBOL enum_variant OsType::Redhat at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:150
+EXTRA_TARGET_SYMBOL enum_variant OsType::RedHatEnterprise at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:153
+EXTRA_TARGET_SYMBOL enum_variant OsType::Redox at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:156
+EXTRA_TARGET_SYMBOL enum_variant OsType::RockyLinux at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:159
+EXTRA_TARGET_SYMBOL enum_variant OsType::Solus at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:162
+EXTRA_TARGET_SYMBOL enum_variant OsType::SUSE at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:165
+EXTRA_TARGET_SYMBOL enum_variant OsType::Ubuntu at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:168
+EXTRA_TARGET_SYMBOL enum_variant OsType::Ultramarine at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:171
+EXTRA_TARGET_SYMBOL enum_variant OsType::Uos at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:174
+EXTRA_TARGET_SYMBOL enum_variant OsType::Void at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:177
+EXTRA_TARGET_SYMBOL enum_variant OsType::Zorin at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:180
+EXTRA_TARGET_SYMBOL enum_variant OsType::Unknown at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:183
+EXTRA_TARGET_SYMBOL enum_variant OsType::Windows at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:186
+EXTRA_TARGET_SYMBOL function OsType::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:189
+EXTRA_TARGET_SYMBOL function OsType::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:230
+EXTRA_TARGET_SYMBOL function OsType::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:233
+EXTRA_TARGET_SYMBOL type OsTypeTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:7
+EXTRA_TARGET_SYMBOL function OsTypeTest::default at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:8
+EXTRA_TARGET_SYMBOL function OsTypeTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:13
+PRESENT property UNAME_FILE at tmp/os_info/src/redox/mod.rs:9 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/redox/Redox.kt:17
+PRESENT function current_platform at tmp/os_info/src/redox/mod.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/redox/Redox.kt:19
+PRESENT function get_version at tmp/os_info/src/redox/mod.rs:27 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/redox/Redox.kt:36
+MISSING_SYMBOL function os_type at tmp/os_info/src/redox/mod.rs:50
+EXTRA_TARGET_SYMBOL type RedoxTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/redox/RedoxTest.kt:8
+EXTRA_TARGET_SYMBOL function RedoxTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/redox/RedoxTest.kt:9
+PRESENT type UnameField at tmp/os_info/src/uname.rs:8 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:12
+PRESENT enum_variant UnameField::Sysname at tmp/os_info/src/uname.rs:9 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:13
+PRESENT enum_variant UnameField::Release at tmp/os_info/src/uname.rs:10 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:14
+PRESENT enum_variant UnameField::Version at tmp/os_info/src/uname.rs:11 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:15
+PRESENT enum_variant UnameField::Machine at tmp/os_info/src/uname.rs:12 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:16
+PRESENT enum_variant UnameField::Nodename at tmp/os_info/src/uname.rs:13 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:17
+PRESENT enum_variant UnameField::OperatingSystem at tmp/os_info/src/uname.rs:14 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:18
+MISSING_SYMBOL function cli_arg_name at tmp/os_info/src/uname.rs:18
+MISSING_SYMBOL function supports_uname_syscall at tmp/os_info/src/uname.rs:29
+MISSING_SYMBOL function get_from_syscall at tmp/os_info/src/uname.rs:33
+PRESENT function uname at tmp/os_info/src/uname.rs:65 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:67
+PRESENT function uname_cli at tmp/os_info/src/uname.rs:71 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:70
+MISSING_SYMBOL function uname_nonempty at tmp/os_info/src/uname.rs:94
+EXTRA_TARGET_SYMBOL function UnameField::cliArgName at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:21
+EXTRA_TARGET_SYMBOL function UnameField::supportsUnameSyscall at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:31
+EXTRA_TARGET_SYMBOL function UnameField::getFromSyscall at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Uname.kt:33
+EXTRA_TARGET_SYMBOL type UnameTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/UnameTest.kt:7
+EXTRA_TARGET_SYMBOL function UnameTest::unameNonempty at src/commonTest/kotlin/io/github/kotlinmania/osinfo/UnameTest.kt:8
+PRESENT function current_platform at tmp/os_info/src/unknown/mod.rs:5 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/unknown/Unknown.kt:8
+MISSING_SYMBOL function os_type at tmp/os_info/src/unknown/mod.rs:16
+EXTRA_TARGET_SYMBOL type UnknownTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/unknown/UnknownTest.kt:8
+EXTRA_TARGET_SYMBOL function UnknownTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/unknown/UnknownTest.kt:9
+PRESENT type Version at tmp/os_info/src/version.rs:10 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:9
+MISSING_SYMBOL enum_variant Version::Unknown at tmp/os_info/src/version.rs:12
+MISSING_SYMBOL enum_variant Version::Semantic at tmp/os_info/src/version.rs:14
+MISSING_SYMBOL enum_variant Version::Rolling at tmp/os_info/src/version.rs:16
+MISSING_SYMBOL enum_variant Version::Custom at tmp/os_info/src/version.rs:18
+MISSING_SYMBOL function from_string at tmp/os_info/src/version.rs:38
+MISSING_SYMBOL function default at tmp/os_info/src/version.rs:50
+MISSING_SYMBOL function fmt at tmp/os_info/src/version.rs:56
+PRESENT function parse_version at tmp/os_info/src/version.rs:72 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:116
+MISSING_SYMBOL function parse_semantic_version at tmp/os_info/src/version.rs:92
+MISSING_SYMBOL function from_string at tmp/os_info/src/version.rs:116
+MISSING_SYMBOL function default at tmp/os_info/src/version.rs:131
+MISSING_SYMBOL function display at tmp/os_info/src/version.rs:136
+EXTRA_TARGET_SYMBOL type Version::Unknown at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:12
+EXTRA_TARGET_SYMBOL type Version::Semantic at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:16
+EXTRA_TARGET_SYMBOL property Version::Semantic::major at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:18
+EXTRA_TARGET_SYMBOL property Version::Semantic::minor at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:19
+EXTRA_TARGET_SYMBOL property Version::Semantic::patch at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:20
+EXTRA_TARGET_SYMBOL type Version::Rolling at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:24
+EXTRA_TARGET_SYMBOL property Version::Rolling::date at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:26
+EXTRA_TARGET_SYMBOL type Version::Custom at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:30
+EXTRA_TARGET_SYMBOL property Version::Custom::value at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:32
+EXTRA_TARGET_SYMBOL function Version::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:35
+EXTRA_TARGET_SYMBOL function Version::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:46
+EXTRA_TARGET_SYMBOL function Version::compareTo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:48
+EXTRA_TARGET_SYMBOL function Version::Companion::fromString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:86
+EXTRA_TARGET_SYMBOL function Version::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:96
+EXTRA_TARGET_SYMBOL function Version::Companion::ordinalOf at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:98
+EXTRA_TARGET_SYMBOL function Version::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:106
+EXTRA_TARGET_SYMBOL type VersionTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:7
+EXTRA_TARGET_SYMBOL function VersionTest::parseSemanticVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:8
+EXTRA_TARGET_SYMBOL function VersionTest::fromString at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:33
+EXTRA_TARGET_SYMBOL function VersionTest::default at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:49
+EXTRA_TARGET_SYMBOL function VersionTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:54
+PRESENT function current_platform at tmp/os_info/src/windows/mod.rs:7 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Windows.kt:8
+MISSING_SYMBOL function os_type at tmp/os_info/src/windows/mod.rs:21
+EXTRA_TARGET_SYMBOL type WindowsTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WindowsTest.kt:9
+EXTRA_TARGET_SYMBOL function WindowsTest::osType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WindowsTest.kt:10
+MISSING_SYMBOL type_alias OSVERSIONINFOEX at tmp/os_info/src/windows/winapi.rs:37
+MISSING_SYMBOL type_alias OSVERSIONINFOEX at tmp/os_info/src/windows/winapi.rs:41
+PRESENT type HKeyWrapper at tmp/os_info/src/windows/winapi.rs:43 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:38
+MISSING_SYMBOL function drop at tmp/os_info/src/windows/winapi.rs:46
+PRESENT function get at tmp/os_info/src/windows/winapi.rs:53 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:64
+PRESENT function version at tmp/os_info/src/windows/winapi.rs:67 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:77
+PRESENT property PROCESSOR_ARCHITECTURE_ARM64 at tmp/os_info/src/windows/winapi.rs:83 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:29
+PRESENT function native_system_info at tmp/os_info/src/windows/winapi.rs:85 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:88
+PRESENT function architecture at tmp/os_info/src/windows/winapi.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:90
+PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:109 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:100
+PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:115 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:100
+PRESENT function version_info at tmp/os_info/src/windows/winapi.rs:146 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:108
+PRESENT function product_name at tmp/os_info/src/windows/winapi.rs:162 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:122
+PRESENT function to_wide at tmp/os_info/src/windows/winapi.rs:242 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:146
+PRESENT function edition at tmp/os_info/src/windows/winapi.rs:248 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:151
+PRESENT function get_proc_address at tmp/os_info/src/windows/winapi.rs:297 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:187
+PRESENT function version at tmp/os_info/src/windows/winapi.rs:325 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:77
+MISSING_SYMBOL function get_version_info at tmp/os_info/src/windows/winapi.rs:331
+MISSING_SYMBOL function get_edition at tmp/os_info/src/windows/winapi.rs:337
+MISSING_SYMBOL function get_bitness at tmp/os_info/src/windows/winapi.rs:369
+MISSING_SYMBOL function empty_module_name at tmp/os_info/src/windows/winapi.rs:376
+MISSING_SYMBOL function non_zero_terminated_module_name at tmp/os_info/src/windows/winapi.rs:382
+MISSING_SYMBOL function empty_proc_name at tmp/os_info/src/windows/winapi.rs:388
+MISSING_SYMBOL function non_zero_terminated_proc_name at tmp/os_info/src/windows/winapi.rs:394
+MISSING_SYMBOL function proc_address at tmp/os_info/src/windows/winapi.rs:399
+MISSING_SYMBOL function get_architecture at tmp/os_info/src/windows/winapi.rs:405
+MISSING_SYMBOL function get_product_name at tmp/os_info/src/windows/winapi.rs:424
+MISSING_SYMBOL function to_wide_str at tmp/os_info/src/windows/winapi.rs:431
+EXTRA_TARGET_SYMBOL property PROCESSOR_ARCHITECTURE_INTEL at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:22
+EXTRA_TARGET_SYMBOL property PROCESSOR_ARCHITECTURE_ARM at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:23
+EXTRA_TARGET_SYMBOL property PROCESSOR_ARCHITECTURE_IA64 at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:24
+EXTRA_TARGET_SYMBOL property PROCESSOR_ARCHITECTURE_AMD64 at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:25
+EXTRA_TARGET_SYMBOL property VER_NT_WORKSTATION at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:31
+EXTRA_TARGET_SYMBOL property VER_SUITE_WH_SERVER at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:32
+EXTRA_TARGET_SYMBOL property SM_SERVERR2 at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:33
+EXTRA_TARGET_SYMBOL property STATUS_SUCCESS at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:34
+EXTRA_TARGET_SYMBOL type_alias HKEY at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:36
+EXTRA_TARGET_SYMBOL property HKeyWrapper::handle at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:39
+EXTRA_TARGET_SYMBOL function HKeyWrapper::drop at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:41
+EXTRA_TARGET_SYMBOL type_alias IsWow64 at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:48
+EXTRA_TARGET_SYMBOL type_alias RtlGetVersion at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:49
+EXTRA_TARGET_SYMBOL type OsVersionInfoEx at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:51
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::dwOSVersionInfoSize at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:52
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::dwMajorVersion at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:53
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::dwMinorVersion at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:54
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::dwBuildNumber at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:55
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::wProductType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:56
+EXTRA_TARGET_SYMBOL property OsVersionInfoEx::wSuiteMask at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:57
+EXTRA_TARGET_SYMBOL type SystemInfo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:60
+EXTRA_TARGET_SYMBOL property SystemInfo::wProcessorArchitecture at src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:61
+EXTRA_TARGET_SYMBOL type WinapiTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:13
+EXTRA_TARGET_SYMBOL function WinapiTest::version at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:14
+EXTRA_TARGET_SYMBOL function WinapiTest::getVersionInfo at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:20
+EXTRA_TARGET_SYMBOL function WinapiTest::getEdition at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:26
+EXTRA_TARGET_SYMBOL function WinapiTest::getBitness at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:59
+EXTRA_TARGET_SYMBOL function WinapiTest::emptyModuleName at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:65
+EXTRA_TARGET_SYMBOL function WinapiTest::nonZeroTerminatedModuleName at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:72
+EXTRA_TARGET_SYMBOL function WinapiTest::emptyProcName at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:79
+EXTRA_TARGET_SYMBOL function WinapiTest::nonZeroTerminatedProcName at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:86
+EXTRA_TARGET_SYMBOL function WinapiTest::procAddress at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:93
+EXTRA_TARGET_SYMBOL function WinapiTest::getArchitecture at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:99
+EXTRA_TARGET_SYMBOL function WinapiTest::getProductName at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:119
+EXTRA_TARGET_SYMBOL function WinapiTest::toWideStr at src/commonTest/kotlin/io/github/kotlinmania/osinfo/windows/WinapiTest.kt:126
+Inventory totals: present=107, declaration_only=0, missing=232
