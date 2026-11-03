@@ -5,9 +5,9 @@ Based on AST analysis, here are the concrete next steps.
 ## Summary
 
 - **Files Present:** 26/26 (100.0%)
-- **Function parity:** 207/249 matched (target 260) — 83.1%
+- **Function parity:** 207/249 matched (target 277) — 83.1%
 - **Class/type parity:** 11/12 matched (target 48) — 91.7%
-- **Combined symbol parity:** 218/261 matched (target 308) — 83.5%
+- **Combined symbol parity:** 218/261 matched (target 325) — 83.5%
 - **Average inline-code cosine:** 0.35 (function body across 26 matched files)
 - **Average documentation cosine:** 0.25 (doc text across 26 matched files)
 - **Cheat-zeroed Files:** 0
@@ -35,7 +35,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Similarity:** 0.18
 - **Dependents:** 1
 - **Priority Score:** 1001508.1
-- **Functions:** 14/14 matched (target 17)
+- **Functions:** 14/14 matched (target 22)
 - **Missing functions:** _none_
 - **Types:** 1/1 matched (target 2)
 - **Missing types:** _none_
@@ -59,7 +59,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Similarity:** 0.17
 - **Dependents:** 0
 - **Priority Score:** 40908.3
-- **Functions:** 4/8 matched (target 6)
+- **Functions:** 4/8 matched (target 10)
 - **Missing functions:** `get`, `get`, `get`, `get`
 - **Types:** 1/1 matched (target 2)
 - **Missing types:** _none_
@@ -95,7 +95,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Similarity:** 0.18
 - **Dependents:** 0
 - **Priority Score:** 10508.2
-- **Functions:** 4/4 matched (target 5)
+- **Functions:** 4/4 matched (target 9)
 - **Missing functions:** _none_
 - **Types:** 0/1 matched (target 2)
 - **Missing types:** `Type`
@@ -119,7 +119,7 @@ Every matched file is listed below with function and type symbol parity.
 - **Similarity:** 0.29
 - **Dependents:** 0
 - **Priority Score:** 907.1
-- **Functions:** 8/8 matched (target 12)
+- **Functions:** 8/8 matched (target 16)
 - **Missing functions:** _none_
 - **Types:** 1/1 matched (target 6)
 - **Missing types:** _none_

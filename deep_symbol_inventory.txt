@@ -35,6 +35,11 @@ EXTRA_TARGET_SYMBOL function Bitness::fmt at src/commonMain/kotlin/io/github/kot
 EXTRA_TARGET_SYMBOL function Bitness::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:33
 EXTRA_TARGET_SYMBOL function Bitness::Companion::runCommandOutput at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:36
 EXTRA_TARGET_SYMBOL function Bitness::Companion::get at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:47
+EXTRA_TARGET_SYMBOL function Bitness::Companion::jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:110
+EXTRA_TARGET_SYMBOL property jsonSchemaDescriptor at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:120
+EXTRA_TARGET_SYMBOL function schemaName at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:125
+EXTRA_TARGET_SYMBOL function schemaId at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:127
+EXTRA_TARGET_SYMBOL function jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Bitness.kt:129
 EXTRA_TARGET_SYMBOL type BitnessTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:8
 EXTRA_TARGET_SYMBOL function BitnessTest::getBitness at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:9
 EXTRA_TARGET_SYMBOL function BitnessTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/BitnessTest.kt:15
@@ -93,12 +98,18 @@ EXTRA_TARGET_SYMBOL function Info::compareTo at src/commonMain/kotlin/io/github/
 EXTRA_TARGET_SYMBOL function Info::Companion::unknown at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:147
 EXTRA_TARGET_SYMBOL function Info::Companion::withType at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:160
 EXTRA_TARGET_SYMBOL function Info::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:173
-EXTRA_TARGET_SYMBOL function Info::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:175
+EXTRA_TARGET_SYMBOL function Info::Companion::jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:175
+EXTRA_TARGET_SYMBOL function Info::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:183
+EXTRA_TARGET_SYMBOL property jsonSchemaDescriptor at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:193
+EXTRA_TARGET_SYMBOL function schemaName at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:198
+EXTRA_TARGET_SYMBOL function schemaId at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:200
+EXTRA_TARGET_SYMBOL function jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Info.kt:202
 EXTRA_TARGET_SYMBOL type InfoTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:7
 EXTRA_TARGET_SYMBOL function InfoTest::unknown at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:8
 EXTRA_TARGET_SYMBOL function InfoTest::withType at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:19
 EXTRA_TARGET_SYMBOL function InfoTest::default at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:73
 EXTRA_TARGET_SYMBOL function InfoTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:78
+EXTRA_TARGET_SYMBOL function InfoTest::jsonSchema at src/commonTest/kotlin/io/github/kotlinmania/osinfo/InfoTest.kt:112
 PRESENT function current_platform at tmp/os_info/src/ios/mod.rs:9 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:16
 PRESENT function version at tmp/os_info/src/ios/mod.rs:28 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:36
 PRESENT function system_version at tmp/os_info/src/ios/mod.rs:36 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/ios/Ios.kt:42
@@ -224,8 +235,8 @@ EXTRA_TARGET_SYMBOL function FileReleaseTest::pikaOsRelease at src/commonTest/ko
 EXTRA_TARGET_SYMBOL function FileReleaseTest::releaseInfoDebug at src/commonTest/kotlin/io/github/kotlinmania/osinfo/linux/FileReleaseTest.kt:467
 MISSING_SYMBOL function get at tmp/os_info/src/linux/lsb_release.rs:9
 PRESENT type LsbRelease at tmp/os_info/src/linux/lsb_release.rs:75 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:19
-PRESENT function retrieve at tmp/os_info/src/linux/lsb_release.rs:81 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:94
-PRESENT function parse at tmp/os_info/src/linux/lsb_release.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:120
+PRESENT function retrieve at tmp/os_info/src/linux/lsb_release.rs:81 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:205
+PRESENT function parse at tmp/os_info/src/linux/lsb_release.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/linux/LsbRelease.kt:231
 MISSING_SYMBOL function debian at tmp/os_info/src/linux/lsb_release.rs:129
 MISSING_SYMBOL function alpaquita at tmp/os_info/src/linux/lsb_release.rs:137
 MISSING_SYMBOL function altlinux at tmp/os_info/src/linux/lsb_release.rs:145
@@ -520,6 +531,11 @@ EXTRA_TARGET_SYMBOL enum_variant OsType::Windows at src/commonMain/kotlin/io/git
 EXTRA_TARGET_SYMBOL function OsType::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:189
 EXTRA_TARGET_SYMBOL function OsType::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:230
 EXTRA_TARGET_SYMBOL function OsType::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:233
+EXTRA_TARGET_SYMBOL function OsType::Companion::jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:235
+EXTRA_TARGET_SYMBOL property jsonSchemaDescriptor at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:245
+EXTRA_TARGET_SYMBOL function schemaName at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:250
+EXTRA_TARGET_SYMBOL function schemaId at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:252
+EXTRA_TARGET_SYMBOL function jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/OsType.kt:254
 EXTRA_TARGET_SYMBOL type OsTypeTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:7
 EXTRA_TARGET_SYMBOL function OsTypeTest::default at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:8
 EXTRA_TARGET_SYMBOL function OsTypeTest::display at src/commonTest/kotlin/io/github/kotlinmania/osinfo/OsTypeTest.kt:13
@@ -559,7 +575,7 @@ MISSING_SYMBOL enum_variant Version::Custom at tmp/os_info/src/version.rs:18
 MISSING_SYMBOL function from_string at tmp/os_info/src/version.rs:38
 MISSING_SYMBOL function default at tmp/os_info/src/version.rs:50
 MISSING_SYMBOL function fmt at tmp/os_info/src/version.rs:56
-PRESENT function parse_version at tmp/os_info/src/version.rs:72 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:116
+PRESENT function parse_version at tmp/os_info/src/version.rs:72 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:264
 MISSING_SYMBOL function parse_semantic_version at tmp/os_info/src/version.rs:92
 MISSING_SYMBOL function from_string at tmp/os_info/src/version.rs:116
 MISSING_SYMBOL function default at tmp/os_info/src/version.rs:131
@@ -574,12 +590,17 @@ EXTRA_TARGET_SYMBOL property Version::Rolling::date at src/commonMain/kotlin/io/
 EXTRA_TARGET_SYMBOL type Version::Custom at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:30
 EXTRA_TARGET_SYMBOL property Version::Custom::value at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:32
 EXTRA_TARGET_SYMBOL function Version::fmt at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:35
-EXTRA_TARGET_SYMBOL function Version::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:46
-EXTRA_TARGET_SYMBOL function Version::compareTo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:48
-EXTRA_TARGET_SYMBOL function Version::Companion::fromString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:86
-EXTRA_TARGET_SYMBOL function Version::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:96
-EXTRA_TARGET_SYMBOL function Version::Companion::ordinalOf at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:98
-EXTRA_TARGET_SYMBOL function Version::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:106
+EXTRA_TARGET_SYMBOL function Version::toString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:55
+EXTRA_TARGET_SYMBOL function Version::compareTo at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:57
+EXTRA_TARGET_SYMBOL function Version::Companion::fromString at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:107
+EXTRA_TARGET_SYMBOL function Version::Companion::default at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:117
+EXTRA_TARGET_SYMBOL function Version::Companion::jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:119
+EXTRA_TARGET_SYMBOL function Version::Companion::ordinalOf at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:127
+EXTRA_TARGET_SYMBOL function Version::Companion::compareNullableStrings at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:135
+EXTRA_TARGET_SYMBOL property jsonSchemaDescriptor at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:145
+EXTRA_TARGET_SYMBOL function schemaName at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:150
+EXTRA_TARGET_SYMBOL function schemaId at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:152
+EXTRA_TARGET_SYMBOL function jsonSchema at src/commonMain/kotlin/io/github/kotlinmania/osinfo/Version.kt:154
 EXTRA_TARGET_SYMBOL type VersionTest at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:7
 EXTRA_TARGET_SYMBOL function VersionTest::parseSemanticVersion at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:8
 EXTRA_TARGET_SYMBOL function VersionTest::fromString at src/commonTest/kotlin/io/github/kotlinmania/osinfo/VersionTest.kt:33
@@ -596,15 +617,15 @@ MISSING_SYMBOL function drop at tmp/os_info/src/windows/winapi.rs:46
 PRESENT function get at tmp/os_info/src/windows/winapi.rs:53 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:64
 PRESENT function version at tmp/os_info/src/windows/winapi.rs:67 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:77
 PRESENT property PROCESSOR_ARCHITECTURE_ARM64 at tmp/os_info/src/windows/winapi.rs:83 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:29
-PRESENT function native_system_info at tmp/os_info/src/windows/winapi.rs:85 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:88
-PRESENT function architecture at tmp/os_info/src/windows/winapi.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:90
-PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:109 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:100
-PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:115 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:100
-PRESENT function version_info at tmp/os_info/src/windows/winapi.rs:146 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:108
-PRESENT function product_name at tmp/os_info/src/windows/winapi.rs:162 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:122
-PRESENT function to_wide at tmp/os_info/src/windows/winapi.rs:242 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:146
-PRESENT function edition at tmp/os_info/src/windows/winapi.rs:248 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:151
-PRESENT function get_proc_address at tmp/os_info/src/windows/winapi.rs:297 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:187
+PRESENT function native_system_info at tmp/os_info/src/windows/winapi.rs:85 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:92
+PRESENT function architecture at tmp/os_info/src/windows/winapi.rs:94 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:94
+PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:109 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:104
+PRESENT function bitness at tmp/os_info/src/windows/winapi.rs:115 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:104
+PRESENT function version_info at tmp/os_info/src/windows/winapi.rs:146 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:112
+PRESENT function product_name at tmp/os_info/src/windows/winapi.rs:162 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:126
+PRESENT function to_wide at tmp/os_info/src/windows/winapi.rs:242 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:150
+PRESENT function edition at tmp/os_info/src/windows/winapi.rs:248 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:155
+PRESENT function get_proc_address at tmp/os_info/src/windows/winapi.rs:297 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:228
 PRESENT function version at tmp/os_info/src/windows/winapi.rs:325 -> src/commonMain/kotlin/io/github/kotlinmania/osinfo/windows/Winapi.kt:77
 MISSING_SYMBOL function get_version_info at tmp/os_info/src/windows/winapi.rs:331
 MISSING_SYMBOL function get_edition at tmp/os_info/src/windows/winapi.rs:337
